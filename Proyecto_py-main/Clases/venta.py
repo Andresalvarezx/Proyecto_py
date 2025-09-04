@@ -20,7 +20,7 @@ class Venta:
 
 
 
-# filepath: PYTHON ANDRESSSSS/Clases/venta.py
+# filepath: PROYECTO_PY/Clases/venta.py
 from database.conexion import obtener_conexion
 
 class Usuario:
